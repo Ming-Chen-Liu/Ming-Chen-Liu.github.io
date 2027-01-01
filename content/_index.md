@@ -75,6 +75,14 @@ sections:
         #       * Analysing
         #       * Modelling
         #       * Deploying
+        - title: AI Agent Optimization Engineer Intern
+          company: Alibaba Group Security Department
+          company_url: 'https://s.alibaba.com/'
+          company_logo: alibaba
+          location: Hangzhou
+          date_start: '2026-05-01'
+          date_end: '2026-09-01'
+          description: Improved agent safety for Taobao’s AI shopping assistant through red-team evaluations, model development, and behavioral modeling for anomaly detection, with a focus on identifying risks in multi-turn conversations, particularly automated scraping.
         - title: Research Intern
           company: CoRe Lab, PKU
           company_url: 'https://www.cis.pku.edu.cn/'
