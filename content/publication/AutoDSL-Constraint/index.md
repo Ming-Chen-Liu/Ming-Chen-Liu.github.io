@@ -36,7 +36,7 @@ publication_types: ['article-journal']
 
 # Publication name and optional abbreviated publication name.
 publication: In *IEEE Transactions on Automation Science and Engineering*
-publication_short: In *T-ASE'25*
+publication_short: In *IEEE T-ASE'25*
 
 abstract: The integration of Advanced Planning and Scheduling (APS) system in smart manufacturing environments requires precise constraint specification to effectively utilize manufacturing resources. While Large Language Models (LLMs) show promise in automating constraint specification from heterogeneous raw manufacturing data, their direct application faces challenges due to natural language ambiguity, non-deterministic outputs, and limited domain knowledge. This paper presents a constraint-centric architecture that regulates LLMs to perform reliable automated constraint specification for production scheduling. The architecture defines a hierarchical structural space organized across three levels, implemented through domain-specific representation to ensure precision and reliability while maintaining flexibility. Furthermore, an automated adaptation algorithm is introduced to efficiently customize the architecture for specific manufacturing configurations. Experimental results demonstrate that our approach successfully balances the generative capabilities of LLMs with the reliability requirements of manufacturing systems, outperforming pure LLM-based approaches in constraint specification tasks.
 
@@ -51,10 +51,7 @@ tags:
 # Display this page in the Featured widget?
 featured: false
 
-links:
-  - name: IEEE Xplore
-    url: 'https://ieeexplore.ieee.org/document/11115108'
-
+url_pdf: 'https://ieeexplore.ieee.org/document/11115108'
 # url_code: 'https://github.com/HugoBlox/hugo-blox-builder'
 # url_dataset: 'https://github.com/HugoBlox/hugo-blox-builder'
 # url_poster: ''
